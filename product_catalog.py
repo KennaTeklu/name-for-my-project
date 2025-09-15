@@ -89,6 +89,7 @@ else:
 # 1. What core operations did you use (e.g., intersections, loops)? Why?
 # to find common tags I used sets and set intersection. loops were used too (iteration reason)
 # 2. How might this code change if you had 1000+ products?
-# if I had 1k+ products instead of just writting all of them here which would be nightmare would have some csv database thingy and connected them
+# if I had 1k+ products instead of just writting all of them here which would be nightmare would have some csv database thingy and connected them. I used googlesheet somewhere else when I was working on some personal project but might be ineffective. I once learned that data could have more dimensions than sheets could handle and to maybe put it in some matrix blah blah. I didn't understand it completely but as many say maybe using sql database might solve the problem.
 # and also instead of having the user get everything on one page which could overload the computer, I would limit the number of products per page and have multiple pages per search results...
 # I would have also added more and more tags to make it better for sorting. 
+# sorting by name, price or whatnot. I would want to make sure that the user would have best experience.
